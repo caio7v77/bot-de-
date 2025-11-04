@@ -1,0 +1,5 @@
+DISPLAY_NAME=RyN Cyans V2.0.0
+MAIN=index.js
+VERSION=recommended
+MEMORY=256
+AUTORESTART=true
